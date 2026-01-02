@@ -1,0 +1,7 @@
+{
+  "name": "VINHA - Gestão de Células",
+  "description": "Aplicativo para gestão de igrejas em células, integrando estudos, devocionais, relatórios e mapa de localização.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
